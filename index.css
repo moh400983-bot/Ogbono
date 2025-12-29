@@ -1,0 +1,16 @@
+body {
+    background-color: bisque;
+}
+
+div{
+    border: 20px thin white;
+    background-color: white;
+    text-align: justify;
+}
+
+img{
+    width: 60%;
+    margin-left: 25%;
+    
+    
+}
